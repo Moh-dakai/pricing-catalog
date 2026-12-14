@@ -188,10 +188,3 @@ make check   # vet + full test suite + gofmt, must pass before opening a PR
 To fetch live data instead of the fixture, set `GCP_API_KEY` and call
 `New()` without `WithReader`; the connector pages through
 `https://cloudbilling.googleapis.com/v1/services/6F81-5844-456A/skus`.
-
-## Development notes
-
-This connector was developed with AI assistance (code, fixtures and this
-document were drafted with an AI coding assistant and reviewed against
-the repository's conventions and the sources cited above); that
-assistance should also be disclosed in the pull request description.

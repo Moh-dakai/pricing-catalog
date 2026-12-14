@@ -48,7 +48,3 @@ Coverage includes the connector contract and expected record count, common canon
 - Only selected product attributes are used directly. Attributes such as `location`, `usagetype`, `groupDescription`, architecture-related metadata, and other provider-specific fields are not independently represented. Distinctions exposed in descriptions and groups remain in `PricingDimension`, and the provider SKU is preserved.
 - The connector does not aggregate usage, convert billing units, combine meters into an estimated bill, or calculate a complete Lambda workload cost.
 - It does not model discounts, taxes, currency conversions, or charges from other AWS services. AWS's published offer-file prices are informational; the applicable service pricing terms should be checked when estimating actual charges.
-
-## AI assistance
-
-AI tools were used to help write and refine tests and simplify the representation of AWS's heavily nested pricing JSON into focused Go structs. The connector's mapping remains provider-specific, and fixture-backed tests check the resulting behavior and important normalization cases.

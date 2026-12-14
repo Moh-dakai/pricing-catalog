@@ -186,10 +186,6 @@ We care most about:
 
 A small, correct implementation is better than a broad implementation that silently produces incorrect data.
 
-## AI-assisted development
-
-AI-assisted development is permitted. You are expected to understand and take ownership of the submitted code and should disclose meaningful AI assistance.
-
 ## Optional: codebase investigation
 
 As a secondary exercise, you may identify up to one additional genuine bug or design issue in the existing codebase.

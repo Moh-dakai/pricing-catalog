@@ -160,10 +160,3 @@ The connector preserves conditional `appliesTo` metadata but does not evaluate
 eligibility, aggregate usage, calculate bills, convert units or currencies,
 apply taxes or discounts, or derive effective end dates. These operations are
 outside the provider-to-catalog mapping.
-
-## AI assistance
-
-AI (Codex) was used to help write and refine the tests and to speed up writing
-and correcting the normalization code in `normalize.go`. It also assisted with
-formatting and drafting this document. The mapping is checked against the
-existing canonical model, fixture expectations, and connector contract tests.

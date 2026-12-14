@@ -63,4 +63,3 @@ Closes #
 **Docs**
 - [ ] The connector has a `DESIGN.md` (sources, mapping decisions, assumptions, limitations, how to run its tests)
 - [ ] README / CONTRIBUTING / `docs/` updated if behaviour or setup changed
-- [ ] Meaningful AI assistance is disclosed
